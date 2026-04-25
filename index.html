@@ -1,0 +1,222 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VULT STORE</title><style>
+body{
+    background:#0b0b0b;
+    color:white;
+    font-family:tahoma;
+    margin:0;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+/* الشبكة */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+/* الكرت */
+.card{
+    background:#1a1a1a;
+    border-radius:18px;
+    overflow:hidden;
+    position:relative;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+/* الخصم */
+.badge{
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:#000000cc;
+    padding:5px 10px;
+    border-radius:10px;
+}
+
+/* المحتوى */
+.content{
+    padding:15px;
+    text-align:center;
+}
+
+.title{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.price{
+    margin:10px 0;
+}
+
+.old{
+    text-decoration:line-through;
+    color:#888;
+}
+
+.new{
+    color:#ff4d4d;
+    font-size:20px;
+}
+
+/* الأزرار */
+.actions{
+    display:flex;
+}
+
+.btn{
+    flex:1;
+    padding:12px;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.cart{
+    background:#caa34c;
+    color:black;
+}
+
+.view{
+    background:#222;
+    color:white;
+}
+
+/* واتساب */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    padding:15px;
+    border-radius:50%;
+}
+</style></head><body><div class="container"><h2>🔥 العروض</h2><div class="grid"><!-- 1 --><div class="card">
+<div class="badge">%57 خصم</div>
+<img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db">
+<div class="content">
+<div class="title">اشتراك فولتشر سنة</div>
+<div class="price">
+<span class="new">149 ريال</span><br>
+<span class="old">350 ريال</span>
+</div>
+</div>
+<div class="actions">
+<button class="btn cart" onclick="orderNow('اشتراك فولتشر سنة',149)">طلب الآن</button>
+<button class="btn view">👁️</button>
+</div>
+</div><!-- 2 --><div class="card">
+<div class="badge">%35 خصم</div>
+<img src="https://images.unsplash.com/photo-1517602302552-471fe67acf66">
+<div class="content">
+<div class="title">اشتراك فولتشر 6 أشهر</div>
+<div class="price">
+<span class="new">99 ريال</span><br>
+<span class="old">180 ريال</span>
+</div>
+</div>
+<div class="actions">
+<button class="btn cart" onclick="orderNow('اشتراك فولتشر 6 أشهر',99)">طلب الآن</button>
+<button class="btn view">👁️</button>
+</div>
+</div><!-- 3 --><div class="card">
+<div class="badge">%25 خصم</div>
+<img src="https://images.unsplash.com/photo-1593784991095-a205069470b6">
+<div class="content">
+<div class="title">اشتراك فولتشر 3 أشهر</div>
+<div class="price">
+<span class="new">69 ريال</span><br>
+<span class="old">120 ريال</span>
+</div>
+</div>
+<div class="actions">
+<button class="btn cart" onclick="orderNow('اشتراك فولتشر 3 أشهر',69)">طلب الآن</button>
+<button class="btn view">👁️</button>
+</div>
+</div><!-- 4 --><div class="card">
+<div class="badge">%50 خصم</div>
+<img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f">
+<div class="content">
+<div class="title">اشتراك فالكـون سنة</div>
+<div class="price">
+<span class="new">195 ريال</span><br>
+<span class="old">450 ريال</span>
+</div>
+</div>
+<div class="actions">
+<button class="btn cart" onclick="orderNow('اشتراك فالكـون سنة',195)">طلب الآن</button>
+<button class="btn view">👁️</button>
+</div>
+</div><!-- 5 --><div class="card">
+<div class="badge">%35 خصم</div>
+<img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba">
+<div class="content">
+<div class="title">اشتراك فالكـون سنتين</div>
+<div class="price">
+<span class="new">390 ريال</span><br>
+<span class="old">600 ريال</span>
+</div>
+</div>
+<div class="actions">
+<button class="btn cart" onclick="orderNow('اشتراك فالكـون سنتين',390)">طلب الآن</button>
+<button class="btn view">👁️</button>
+</div>
+</div><!-- 6 --><div class="card">
+<div class="badge">%44 خصم</div>
+<img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4">
+<div class="content">
+<div class="title">اشتراك فالكـون 3 أشهر</div>
+<div class="price">
+<span class="new">89 ريال</span><br>
+<span class="old">160 ريال</span>
+</div>
+</div>
+<div class="actions">
+<button class="btn cart" onclick="orderNow('اشتراك فالكـون 3 أشهر',89)">طلب الآن</button>
+<button class="btn view">👁️</button>
+</div>
+</div><!-- 7 --><div class="card">
+<div class="badge">%56 خصم</div>
+<img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc">
+<div class="content">
+<div class="title">اشتراك فالكـون 6 أشهر</div>
+<div class="price">
+<span class="new">110 ريال</span><br>
+<span class="old">250 ريال</span>
+</div>
+</div>
+<div class="actions">
+<button class="btn cart" onclick="orderNow('اشتراك فالكـون 6 أشهر',110)">طلب الآن</button>
+<button class="btn view">👁️</button>
+</div>
+</div></div></div><a class="whatsapp" href="https://wa.me/966549216086">💬</a>
+
+<script>
+function orderNow(name, price){
+    let msg = "طلب:%0A" + name + " - " + price + " ريال";
+    window.open("https://wa.me/966549216086?text=" + msg);
+}
+</script></body>
+</html>
